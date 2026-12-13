@@ -1,0 +1,395 @@
+body {
+    background-color: oldlace;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+
+.navigationbar {
+    display: flex;
+    justify-content: center;
+   
+    background-color: cadetblue;
+    border: solid 1px black;
+
+}
+
+.navigationlinks {
+    text-decoration: none;
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    align-items: center;
+    text-decoration: none;   
+}
+
+.navigationlinks a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    padding: 12px 22px;
+    border-radius: 20px;
+    
+    transition: 0.3s;
+}
+
+
+.navigationlinks a:hover {
+    background-color: darkseagreen;
+    text-decoration: none;
+    color: black;
+}
+
+.homepage {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    padding: 50px 30px;
+    gap: 50px;
+}
+
+.homecontent {
+    flex: 1;
+    text-align: left;
+}
+
+.homepage h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: black;
+}
+
+.homepage h2 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.homebutton {
+    display: inline-block;
+    background-color: navy;
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    font-size: 13px;
+}
+
+
+.footer {
+    background-color: cadetblue;
+    color: white;
+    padding: 25px 40px;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.footer-content h3 {
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.footer-content p {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.footer-credit {
+    border-top: 1px solid rgba(255,255,255,0.4);
+    padding-top: 15px;
+}
+
+.footer-credit p {
+    font-size: 12px;
+    margin: 0;
+}
+
+.aboutme {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 30px;
+    gap: 50px;
+}
+
+
+.aboutcontent {
+    flex: 1;
+    text-align: left;
+}
+
+.aboutcontent h1 {
+    font-size: 40px;
+    color: black;
+    margin-bottom: 25px;
+}
+
+.aboutcontent p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #222222;
+}
+
+
+.aboutimage {
+    flex: 1;
+    text-align: right;
+}
+
+.aboutimage img {
+    width: 400px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+.aboutdetails {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 30px;
+}
+
+.detailcard {
+    background-color: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+.detailcard:hover {
+    transform: translateY(-5px);
+}
+
+.detailicon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.detailcard h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.detailcard p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+.moreabout {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 30px;
+}
+
+.moreheading {
+    margin-bottom: 30px;
+}
+
+.moreheading p {
+    color: cadetblue;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.moreheading h2 {
+    font-size: 32px;
+    color: black;
+}
+
+.morecontent {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.moreitem {
+    padding: 20px;
+    border-left: 3px solid black;
+    background-color: darkseagreen;
+    border-radius: 20px;
+}
+
+.moreitem h3 {
+    font-size: 18px;
+}
+
+.moreitem p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+.education {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 30px;
+}
+
+.educationheading {
+    margin-bottom: 35px;
+}
+
+.educationheading p {
+    color: cadetblue;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.educationheading h2 {
+    font-size: 32px;
+    color: black;
+}
+
+.educationlist {
+    border-left: 3px solid cadetblue;
+    padding-left: 30px;
+}
+
+.educationitem {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.educationitem::before {
+    content: "";
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    background-color: cadetblue;
+    border-radius: 50%;
+    left: -39px;
+    top: 5px;
+}
+
+.educationitem h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.educationitem h4 {
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.educationitem p {
+    font-size: 13px;
+    color: gray;
+}
+
+
+.albumgrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.albumcard {
+    text-decoration: none;
+    color: #222222;
+    background-color: white;
+    padding: 12px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.albumcard:hover {
+    transform: translateY(-5px);
+}
+
+.albumcard img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.albuminfo {
+    padding: 10px 5px;
+}
+
+.albuminfo h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.albuminfo p {
+    font-size: 13px;
+    color: gray;
+}
+
+
+.contact {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 30px;
+    min-height: 400px;
+}
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-heading p {
+    color: cadetblue;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.contact-heading h1 {
+    font-size: 40px;
+    color: black;
+}
+
+.contact-heading h3 {
+    font-size: 15px;
+    font-weight: normal;
+    color: #555;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #222222;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    background-color: #f8f5ed;
+}
+
+.contact-card h2 {
+    font-size: 18px;
+}
+
+.contact-card p {
+    font-size: 14px;
+    color: gray;
+}
+
+.contact-icon {
+    font-size: 28px;
+    color: cadetblue;
+    margin-bottom: 15px;
+}
